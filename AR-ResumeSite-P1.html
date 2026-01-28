@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Three-Tier Web Application Project - Alexander Rothman">
+    <title>Project 1: Three-Tier Web Application - Alexander Rothman</title>
+</head>
+<body>
+    <header>
+        <h1>Alexander Rothman - Projects</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Resume</a></li>
+                <li><a href="project1.html">Project 1: Three-Tier Web Application</a></li>
+                <li><a href="project2.html">Project 2: Virtual Machine Network</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <article>
+            <h2>Three-Tier Web Application</h2>
+            
+            <figure>
+                <img src="project1-image.png" 
+                     alt="File structure showing Java Servlets, Property Files, SQL Setup Files, Supporting Documents, UI Files folders, and Apache Tomcat installation"
+                     width="800">
+                <figcaption>Project file structure (Apache Tomcat was uninstalled after course completion to conserve disk space)</figcaption>
+            </figure>
+
+            <section id="project-description">
+                <h3>Project Description</h3>
+                <p>
+                    This project was developed for CNT 4714 (Computer Networks and Distributed Processing) and represents a 
+                    comprehensive three-tier web application built using Java servlet technology, Apache Tomcat server, and 
+                    MySQL database integration. The application demonstrates enterprise-level architecture patterns and 
+                    implements complex business logic for managing supplier, parts, jobs, and shipments data.
+                </p>
+                <p>
+                    The three-tier architecture consists of:
+                </p>
+                <ul>
+                    <li><strong>Presentation Layer:</strong> HTML and JSP pages providing the user interface for data entry, queries, and results display</li>
+                    <li><strong>Application Layer:</strong> Java servlets handling business logic, request processing, and session management</li>
+                    <li><strong>Data Layer:</strong> MySQL database with properly normalized tables and complex relationships</li>
+                </ul>
+                <p>
+                    The application features multiple functional components including user authentication, database operations 
+                    (CREATE, READ, UPDATE, DELETE), transaction logging, and dynamic content generation. Users can interact 
+                    with the system through web forms to query and manipulate data, with all operations being validated and 
+                    logged for auditing purposes.
+                </p>
+                <p>
+                    Key technical implementations included:
+                </p>
+                <ul>
+                    <li>Configured Apache Tomcat 11.0.14 as the servlet container and web server</li>
+                    <li>Developed multiple Java servlets to handle different business operations</li>
+                    <li>Implemented JDBC (Java Database Connectivity) for MySQL integration</li>
+                    <li>Created property files for configuration management and database connection parameters</li>
+                    <li>Built SQL setup scripts to initialize database schema and populate test data</li>
+                    <li>Designed JSP pages with dynamic content rendering based on servlet responses</li>
+                    <li>Implemented session management for user authentication and state persistence</li>
+                    <li>Created comprehensive error handling and validation mechanisms</li>
+                    <li>Developed an operations logging system to track all database transactions</li>
+                </ul>
+                <p>
+                    The project required careful attention to the Model-View-Controller (MVC) design pattern, separating 
+                    concerns between data models, business logic, and presentation. This separation of concerns made the 
+                    application more maintainable and allowed for independent testing of each layer.
+                </p>
+                <p>
+                    Note: The image shown depicts the project's file structure. Apache Tomcat was uninstalled after the 
+                    course concluded to free up disk space, but the project files and documentation remain preserved.
+                </p>
+            </section>
+
+            <section id="skills-learned">
+                <h3>Skills Learned</h3>
+                <ul>
+                    <li><strong>Java Servlet Programming:</strong> Mastered servlet lifecycle, request/response handling, and session management in enterprise Java applications</li>
+                    <li><strong>Three-Tier Architecture:</strong> Gained deep understanding of separating presentation, application, and data layers in web applications</li>
+                    <li><strong>Apache Tomcat Administration:</strong> Learned to configure, deploy, and manage applications on Apache Tomcat servlet container</li>
+                    <li><strong>JDBC and Database Connectivity:</strong> Developed expertise in connecting Java applications to MySQL databases using JDBC drivers</li>
+                    <li><strong>MySQL Database Management:</strong> Enhanced skills in database design, SQL query optimization, and transaction management</li>
+                    <li><strong>JSP Development:</strong> Learned to create dynamic web pages using JavaServer Pages with embedded Java code and expression language</li>
+                    <li><strong>MVC Design Pattern:</strong> Applied Model-View-Controller architecture to create maintainable, scalable applications</li>
+                    <li><strong>Web Application Security:</strong> Implemented authentication mechanisms and input validation to prevent SQL injection and other attacks</li>
+                    <li><strong>Configuration Management:</strong> Used property files and configuration files to manage application settings and database parameters</li>
+                    <li><strong>Error Handling:</strong> Developed robust error handling strategies including exception catching, logging, and user-friendly error messages</li>
+                    <li><strong>HTTP Protocol:</strong> Deepened understanding of HTTP methods (GET, POST), status codes, headers, and cookies</li>
+                    <li><strong>Session Management:</strong> Implemented user sessions, maintaining state across multiple requests</li>
+                    <li><strong>Software Documentation:</strong> Created supporting documentation including setup instructions, API documentation, and user guides</li>
+                    <li><strong>Project Organization:</strong> Learned to structure large projects with multiple components, maintaining clean separation of code, configuration, and resources</li>
+                    <li><strong>Debugging Web Applications:</strong> Developed troubleshooting skills for multi-tier applications, tracking issues across layers</li>
+                    <li><strong>Build and Deployment:</strong> Gained experience in packaging web applications and deploying them to servlet containers</li>
+                </ul>
+            </section>
+
+            <section id="technical-stack">
+                <h3>Technical Stack</h3>
+                <ul>
+                    <li><strong>Server:</strong> Apache Tomcat 11.0.14</li>
+                    <li><strong>Programming Language:</strong> Java (Servlets, JSP)</li>
+                    <li><strong>Database:</strong> MySQL with JDBC connectivity</li>
+                    <li><strong>Front-End:</strong> HTML, JSP, CSS</li>
+                    <li><strong>Architecture:</strong> Three-tier web application with MVC pattern</li>
+                    <li><strong>Tools:</strong> Eclipse/IntelliJ IDE, MySQL Workbench, Git</li>
+                </ul>
+            </section>
+
+            <section id="project-components">
+                <h3>Project Components</h3>
+                <p>As shown in the file structure image, the project is organized into several key directories:</p>
+                <ul>
+                    <li><strong>Java Servlets:</strong> Contains servlet classes handling business logic and request processing</li>
+                    <li><strong>Property Files:</strong> Configuration files for database connections and application settings</li>
+                    <li><strong>SQL Setup Files:</strong> Database initialization scripts, schema definitions, and test data</li>
+                    <li><strong>Supporting Documents:</strong> Project documentation, requirements, and user guides</li>
+                    <li><strong>UI Files:</strong> HTML and JSP files for the presentation layer</li>
+                </ul>
+            </section>
+        </article>
+    </main>
+
+    <footer>
+        <p><a href="index.html">← Back to Resume</a></p>
+        <p>&copy; 2026 Alexander Rothman. All rights reserved.</p>
+    </footer>
+</body>
+</html>
