@@ -1,0 +1,288 @@
+/* Basic Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f4f4f4;
+}
+
+/* Header */
+header {
+    background-color: #2c3e50;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+/* Navigation */
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+nav li {
+    margin: 10px 0;
+}
+
+nav a {
+    display: block;
+    background-color: #34495e;
+    color: white;
+    padding: 12px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+nav a:hover {
+    background-color: #3498db;
+}
+
+/* Main Content */
+main {
+    padding: 20px;
+    max-width: 100%;
+}
+
+/* Sections */
+section {
+    background-color: white;
+    margin-bottom: 20px;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+section h2 {
+    color: #2c3e50;
+    font-size: 22px;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #3498db;
+    padding-bottom: 8px;
+}
+
+section h3 {
+    color: #3498db;
+    font-size: 18px;
+    margin-top: 15px;
+    margin-bottom: 10px;
+}
+
+section p {
+    margin-bottom: 12px;
+}
+
+/* Articles */
+article {
+    margin-bottom: 20px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #ddd;
+}
+
+article:last-child {
+    border-bottom: none;
+}
+
+/* Lists */
+ul {
+    margin-left: 25px;
+    margin-bottom: 15px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+/* Contact Section */
+#contact ul {
+    list-style: none;
+    margin-left: 0;
+}
+
+#contact a {
+    color: #3498db;
+    text-decoration: none;
+}
+
+#contact a:hover {
+    text-decoration: underline;
+}
+
+/* Links */
+a {
+    color: #3498db;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #2980b9;
+}
+
+/* Skills Lists */
+#skills ul {
+    list-style: none;
+    margin-left: 0;
+}
+
+#skills li {
+    background-color: #ecf0f1;
+    padding: 10px;
+    margin-bottom: 8px;
+    border-radius: 4px;
+    border-left: 3px solid #3498db;
+}
+
+#skills li:hover {
+    background-color: #d5dbdb;
+}
+
+/* Images */
+figure {
+    margin: 20px 0;
+    text-align: center;
+}
+
+figure img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 5px;
+    border: 2px solid #ddd;
+}
+
+figcaption {
+    margin-top: 10px;
+    font-style: italic;
+    color: #666;
+}
+
+/* Footer */
+footer {
+    background-color: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+footer a {
+    color: #3498db;
+}
+
+footer a:hover {
+    color: #5dade2;
+}
+
+/* Mobile First - Default styles above are for 412px */
+
+/* Tablet and Up (768px and above) */
+@media screen and (min-width: 768px) {
+    header h1 {
+        font-size: 30px;
+    }
+
+    nav ul {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    nav li {
+        margin: 0;
+        flex: 0 1 auto;
+    }
+
+    nav a {
+        padding: 12px 20px;
+    }
+
+    main {
+        padding: 30px;
+        max-width: 900px;
+        margin: 0 auto;
+    }
+
+    section {
+        padding: 30px;
+    }
+
+    section h2 {
+        font-size: 26px;
+    }
+}
+
+/* Desktop (1920px) */
+@media screen and (min-width: 1920px) {
+    body {
+        background-color: #e8e8e8;
+    }
+
+    header {
+        padding: 30px;
+    }
+
+    header h1 {
+        font-size: 36px;
+    }
+
+    nav ul {
+        gap: 15px;
+    }
+
+    nav a {
+        padding: 15px 30px;
+        font-size: 18px;
+    }
+
+    main {
+        max-width: 1400px;
+        padding: 40px;
+    }
+
+    section {
+        padding: 40px;
+        margin-bottom: 30px;
+    }
+
+    section:hover {
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    }
+
+    section h2 {
+        font-size: 32px;
+        margin-bottom: 20px;
+    }
+
+    section h3 {
+        font-size: 22px;
+    }
+
+    article {
+        padding-bottom: 30px;
+    }
+
+    #skills li {
+        padding: 12px;
+        font-size: 16px;
+    }
+
+    #skills li:hover {
+        transform: translateX(5px);
+        transition: transform 0.2s;
+    }
+
+    figure img {
+        max-width: 80%;
+    }
+}
